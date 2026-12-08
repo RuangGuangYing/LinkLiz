@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78350F"/>
+      <stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g3)"/>
+  <circle cx="200" cy="135" r="56" fill="#FEF3C7"/>
+  <circle cx="182" cy="128" r="7" fill="#78350F"/>
+  <circle cx="218" cy="128" r="7" fill="#78350F"/>
+  <path d="M186 150C194 158 206 158 214 150" stroke="#9A3412" stroke-width="4" stroke-linecap="round"/>
+  <path d="M150 96L172 64L194 92M250 96L228 64L206 92" fill="#FDE68A"/>
+  <text x="24" y="276" fill="#FFEDD5" font-family="sans-serif" font-size="14" font-weight="bold">CHIBI MASCOT PACK</text>
+</svg>

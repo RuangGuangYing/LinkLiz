@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g2)"/>
+  <rect x="44" y="42" width="312" height="190" rx="18" stroke="#7DD3FC" stroke-width="3" fill="#0284C7" fill-opacity="0.18"/>
+  <circle cx="114" cy="138" r="38" fill="#BAE6FD"/>
+  <rect x="172" y="106" width="148" height="18" rx="9" fill="#E0F2FE"/>
+  <rect x="172" y="140" width="110" height="14" rx="7" fill="#7DD3FC" fill-opacity="0.7"/>
+  <text x="24" y="276" fill="#E0F2FE" font-family="sans-serif" font-size="14" font-weight="bold">VTUBER STREAM OVERLAY</text>
+</svg>
